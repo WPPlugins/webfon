@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="100%" height="100%" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;">
+    <path d="M12.001,0C9.212,0 6.859,2.228 6.621,5.094C6.221,4.998 5.812,4.949 5.401,4.949C5.401,4.949 5.4,4.949 5.4,4.949C2.438,4.949 0,7.463 0,10.518C0,12.735 1.284,14.749 3.258,15.629C2.775,16.481 2.521,17.45 2.521,18.437C2.522,21.491 4.959,24.004 7.921,24.004C9.518,24.004 11.036,23.273 12.061,22.011C13.086,23.272 14.603,24.001 16.199,24.001C19.161,24.001 21.599,21.488 21.599,18.433C21.599,17.469 21.356,16.521 20.894,15.683C22.789,14.768 24.004,12.796 24.004,10.639C24.004,7.585 21.567,5.071 18.604,5.071C18.195,5.071 17.788,5.12 17.389,5.214C17.209,2.299 14.834,0.001 12.001,0Z" style="fill:url(#_Linear1);fill-rule:nonzero;"/>
+    <g>
+      <path d="M8.812,16.412C10.694,18.113 12.935,19.373 14.688,19.254C15.477,19.2 16.149,18.87 16.665,18.202C16.965,17.808 17.139,17.36 17.112,16.932C17.092,16.616 16.956,16.322 16.65,16.127L14.692,14.881C14.392,14.698 14.147,14.614 13.927,14.629C13.646,14.648 13.412,14.828 13.149,15.131L12.743,15.601C12.686,15.669 12.605,15.711 12.518,15.718C12.42,15.724 12.332,15.693 12.263,15.665C11.877,15.483 11.192,14.953 10.548,14.377C9.91,13.8 9.311,13.17 9.091,12.792C9.043,12.718 9.015,12.633 9.008,12.545C9.002,12.463 9.021,12.379 9.084,12.306L9.482,11.817C9.739,11.508 9.882,11.245 9.864,10.955C9.849,10.729 9.736,10.49 9.515,10.207L8.079,8.387C7.846,8.099 7.539,7.987 7.209,8.009C6.805,8.037 6.396,8.254 6.064,8.638C5.509,9.264 5.292,10.006 5.343,10.806C5.459,12.615 6.937,14.717 8.812,16.412" style="fill:white;fill-rule:nonzero;"/>
+      <path d="M13.979,10.654C13.556,10.264 13.059,9.953 12.519,9.735M13.979,10.654C14.393,11.028 14.749,11.488 15.02,11.995" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:1.3px;stroke-dasharray:6,6;stroke-dashoffset:6;">
+        <animate attributeName="stroke-dashoffset" begin="0.2s" dur="2.7s" keyTimes="0;0.3;0.6;1" values="6;0;6;6" repeatCount="indefinite"/>
+      </path>
+      <path d="M15.351,9.028C14.507,8.264 13.47,7.735 12.333,7.509M15.351,9.028C16.188,9.792 16.832,10.775 17.191,11.9" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:1.3px;stroke-dasharray:8,8;stroke-dashoffset:8;">
+        <animate attributeName="stroke-dashoffset" begin=".5s" dur="2.7s" keyTimes="0;0.3;0.6;1" values="8;0;8;8" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(16.803,23.279,-23.279,16.803,3.59964,-21.14)"><stop offset="0" style="stop-color:rgb(27,177,82);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(18,148,67);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>

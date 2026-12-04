@@ -1,0 +1,248 @@
+/* Settings → Webfon. Sizes and colors are the WordPress Design System's (wp-admin/css/colors/_tokens.scss). */
+
+.webfon {
+	max-width: 800px;
+}
+
+.webfon-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 16px 0 24px;
+}
+
+.webfon-header img {
+	display: block;
+}
+
+.wrap.webfon .webfon-header h1 {
+	padding: 0;
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 28px;
+}
+
+.webfon-header .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.webfon-header .button .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	line-height: 1;
+}
+
+.webfon .card {
+	max-width: none;
+	margin: 0 0 16px;
+	padding: 24px;
+}
+
+.webfon .card h2 {
+	margin: 0;
+	font-size: 15px;
+	line-height: 24px;
+}
+
+.webfon .card p {
+	margin: 4px 0 0;
+	color: #757575;
+}
+
+/* Not connected */
+
+.webfon .webfon-welcome {
+	padding: 48px 32px 32px;
+	text-align: center;
+}
+
+.webfon .webfon-welcome h2 {
+	font-size: 20px;
+	line-height: 28px;
+}
+
+.webfon .webfon-welcome p {
+	max-width: 480px;
+	margin: 8px auto 24px;
+	font-size: 14px;
+	line-height: 24px;
+}
+
+/* Connected */
+
+.webfon-status {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 16px;
+}
+
+.webfon-dot {
+	flex: none;
+	width: 10px;
+	height: 10px;
+	margin: 0 4px;
+	border-radius: 50%;
+	background: #4ab866;
+	box-shadow: 0 0 0 4px #eff9f1;
+}
+
+.webfon-actions {
+	display: flex;
+	gap: 8px;
+	margin-inline-start: auto;
+}
+
+/* Core's button states all read the theme color: red ($alert-red) here, hover and active its darker shade. */
+.webfon-disconnect {
+	--wp-admin-theme-color: #cc1818;
+	--wp-admin-theme-color--rgb: 204, 24, 24;
+	--wp-admin-theme-color-darker-20: #710d0d;
+}
+
+.webfon-checks {
+	margin: 20px 0 0;
+	border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.webfon-checks li {
+	display: grid;
+	grid-template-columns: 20px 1fr;
+	gap: 2px 16px;
+	margin: 0;
+	padding: 16px 0;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.webfon-checks .dashicons {
+	grid-row: span 2;
+	color: #4ab866;
+}
+
+.webfon-checks .is-off .dashicons {
+	color: #949494;
+}
+
+.webfon-checks .is-warning .dashicons {
+	color: #f0b849;
+}
+
+.webfon-checks strong {
+	color: #1e1e1e;
+}
+
+.webfon-checks li > span:last-child {
+	color: #757575;
+}
+
+/* The AI agent's tools, sent by Connect and Reconnect */
+
+.webfon-tools {
+	margin: 20px 0 0;
+	text-align: start;
+}
+
+.webfon-welcome .webfon-tools {
+	max-width: 480px;
+	margin: 0 auto 24px;
+}
+
+.webfon-tools legend {
+	padding: 0;
+	color: #1e1e1e;
+	font-weight: 600;
+}
+
+.webfon .webfon-tools p {
+	margin: 4px 0 0;
+	font-size: 13px;
+	line-height: 20px;
+}
+
+.webfon-tools div {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 8px 16px;
+	margin-top: 12px;
+}
+
+/* A pasted connection code */
+
+.webfon-code {
+	margin-top: 16px;
+}
+
+.webfon-code summary {
+	display: inline-block;
+	color: var(--wp-admin-theme-color, #3858e9);
+	cursor: pointer;
+}
+
+.webfon-code summary:hover {
+	text-decoration: underline;
+}
+
+.webfon-code form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.webfon-welcome .webfon-code form {
+	justify-content: center;
+}
+
+/* Settings */
+
+.webfon .card textarea {
+	display: block;
+	margin-top: 16px;
+}
+
+.webfon .webfon-advanced {
+	padding: 0;
+}
+
+.webfon-advanced summary {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 20px 24px;
+	list-style: none;
+	cursor: pointer;
+}
+
+.webfon-advanced summary::-webkit-details-marker {
+	display: none;
+}
+
+.webfon-advanced summary::after {
+	content: "\f347"; /* dashicons-arrow-down-alt2 */
+	margin-inline-start: auto;
+	color: #757575;
+	font: normal 20px/1 dashicons;
+}
+
+.webfon-advanced[open] summary {
+	border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.webfon-advanced[open] summary::after {
+	content: "\f343"; /* dashicons-arrow-up-alt2 */
+}
+
+.webfon-advanced summary span {
+	color: #757575;
+}
+
+.webfon-advanced-body {
+	padding: 0 24px 8px;
+}
+
+.webfon-advanced .form-table th {
+	width: 160px;
+}
