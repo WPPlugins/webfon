@@ -4,7 +4,7 @@ Tags: web phone, click to call, voice call, video call, live chat
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -56,6 +56,9 @@ Yes: list their addresses under Settings → Webfon → Hide on pages, one per l
 Tick its tools under Settings → Webfon and Reconnect while your provider has an AI agent in the Webfon panel: the panel adds the ticked tools to the agent and sends its signing secret back here. The agent then asks the plugin for the signed-in customer it chats with alone; a call without the secret's signature is refused, and an unticked tool's address answers no call.
 
 == Changelog ==
+
+= 1.0.1 =
+* The plugin's icon in the plugin directory.
 
 = 1.0.0 =
 * First release.
